@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#42050D" />
+  <title>PAYAL MANDAP DECORATION &amp; CATERING SERVICES — Royal Wedding Experience</title>
+  <meta
+    name="description"
+    content="Welcome to Payal Mandap Decoration & Catering Services. Experience our royal Indian wedding blessings, couple showcase, lucky spin wheel, and hospitality."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="royal-pattern-bg" aria-hidden="true"></div>
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Scroll Progress Dots -->
+  <nav class="scroll-rail" aria-label="Celebration Sections">
+    <button class="scroll-dot active" data-target="welcome" aria-label="1. Brand Welcome" title="Brand Welcome"></button>
+    <button class="scroll-dot" data-target="blessings" aria-label="2. Divine Blessings" title="Divine Blessings"></button>
+    <button class="scroll-dot" data-target="couple" aria-label="3. Wedding Couple" title="Wedding Couple"></button>
+    <button class="scroll-dot" data-target="spin" aria-label="4. Lucky Spin Wheel" title="Lucky Spin Wheel"></button>
+    <button class="scroll-dot" data-target="feedback" aria-label="5. Feedback" title="Feedback"></button>
+    <button class="scroll-dot" data-target="contact" aria-label="6. Thank You &amp; Contact" title="Thank You &amp; Contact"></button>
+  </nav>
+
+  <main class="experience-main">
+    <!-- ================================================================
+         SCREEN 1: BRAND WELCOME
+         ================================================================ -->
+    <section id="welcome" class="story-section section-welcome">
+      <div class="welcome-aura" aria-hidden="true"></div>
+
+      <!-- Subtle Mandala Backdrop -->
+      <svg class="welcome-mandala-ring" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <circle cx="100" cy="100" r="94" stroke="#F3D878" stroke-width="0.6" stroke-dasharray="3 4" />
+        <circle cx="100" cy="100" r="78" stroke="#D4AF37" stroke-width="0.8" />
+        <circle cx="100" cy="100" r="60" stroke="#F3D878" stroke-width="0.6" stroke-dasharray="2 3" />
+        <g stroke="#E2BE58" stroke-width="0.7">
+          <path d="M100 6 L108 32 L100 58 L92 32 Z" />
+          <path d="M100 194 L108 168 L100 142 L92 168 Z" />
+          <path d="M6 100 L32 92 L58 100 L32 108 Z" />
+          <path d="M194 100 L168 92 L142 100 L168 108 Z" />
+          <path d="M33 33 L56 46 L70 70 L46 56 Z" />
+          <path d="M167 167 L144 154 L130 130 L154 144 Z" />
+          <path d="M167 33 L154 56 L130 70 L144 46 Z" />
+          <path d="M33 167 L46 144 L70 130 L56 154 Z" />
+        </g>
+      </svg>
+
+      <div class="section-inner">
+        <div class="welcome-card reveal-item">
+          <!-- Royal Kalash / Lotus Crest -->
+          <svg class="welcome-crest" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <path d="M40 8C44 18 52 24 52 32C52 38.6 46.6 44 40 44C33.4 44 28 38.6 28 32C28 24 36 18 40 8Z" stroke="currentColor" stroke-width="2" fill="rgba(243,216,120,0.14)" />
+            <path d="M20 34C27 32 33 37 35 44C27 46 21 41 20 34Z" stroke="currentColor" stroke-width="1.8" fill="rgba(243,216,120,0.1)" />
+            <path d="M60 34C53 32 47 37 45 44C53 46 59 41 60 34Z" stroke="currentColor" stroke-width="1.8" fill="rgba(243,216,120,0.1)" />
+            <path d="M26 50H54L50 64C49 68 45 71 40 71C35 71 31 68 30 64L26 50Z" stroke="currentColor" stroke-width="2" fill="rgba(212,175,55,0.22)" />
+            <path d="M22 50H58" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="40" cy="27" r="3" fill="currentColor" />
+          </svg>
+
+          <p class="welcome-namaste">Shubh Vivaah • Warmest Royal Welcome</p>
+
+          <h1 class="brand-title">PAYAL MANDAP DECORATION &amp; CATERING SERVICES</h1>
+
+          <div class="royal-divider" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2l2.6 6.2L21 10.8l-6.4 2.6L12 20l-2.6-6.6L3 10.8l6.4-2.6L12 2z" />
+            </svg>
+          </div>
+
+          <p class="welcome-subtitle">
+            Crafting timeless mandaps, sacred hospitality, and unforgettable royal culinary moments.
+          </p>
+        </div>
+
+        <button id="scroll-begin-btn" class="scroll-cue-btn reveal-item reveal-delay-2" type="button">
+          <span>Scroll to Experience</span>
+          <span class="scroll-cue-pill" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SCREEN 2: GOD BLESSINGS IMAGE (LORD GANESHA)
+         ================================================================ -->
+    <section id="blessings" class="story-section section-blessings">
+      <div class="section-inner">
+        <span class="section-eyebrow reveal-item">Sacred Invocation</span>
+
+        <div class="spiritual-halo reveal-item reveal-delay-1">
+          <div class="arch-frame">
+            <div class="arch-frame-inner">
+              <img
+                src="assets/ganesha.jpg"
+                alt="Lord Ganesha seated on a lotus with divine golden aura"
+                loading="eager"
+              />
+            </div>
+          </div>
+        </div>
+
+        <h2 class="blessing-quote reveal-item reveal-delay-2">With the Divine Blessings</h2>
+
+        <div class="royal-divider reveal-item reveal-delay-2" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l2.6 6.2L21 10.8l-6.4 2.6L12 20l-2.6-6.6L3 10.8l6.4-2.6L12 2z" />
+          </svg>
+        </div>
+
+        <p class="blessing-mantra reveal-item reveal-delay-3">
+          May Lord Ganesha bless this auspicious union with harmony, abundance, and eternal grace.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SCREEN 3: WEDDING COUPLE IMAGE
+         ================================================================ -->
+    <section id="couple" class="story-section section-couple">
+      <div class="section-inner">
+        <div class="couple-royal-card reveal-item">
+          <span class="section-eyebrow">Royal Celebration</span>
+
+          <div class="couple-portrait-wrap reveal-item reveal-delay-1">
+            <div class="couple-portrait-inner">
+              <img
+                src="assets/wedding-couple.jpg"
+                alt="Indian bride and groom celebrating beneath a floral royal mandap"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <h2 class="couple-headline reveal-item reveal-delay-2">
+            Celebrating Love, Happiness &amp; Togetherness
+          </h2>
+
+          <div class="royal-divider reveal-item reveal-delay-2" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+            </svg>
+          </div>
+
+          <p class="couple-subtext reveal-item reveal-delay-3">
+            Two hearts, cherished traditions, and a lifetime of radiant memories adorned with marigold &amp; rose.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SCREEN 4: INTERACTIVE LUCKY SPIN WHEEL
+         ================================================================ -->
+    <section id="spin" class="story-section section-spin">
+      <div class="section-inner">
+        <span class="section-eyebrow reveal-item">Royal Guest Delight</span>
+        <h2 class="spin-title reveal-item">Spin the Celebration Wheel</h2>
+        <p class="spin-subtitle reveal-item reveal-delay-1">
+          Try your luck once for a special wedding surprise from Payal Mandap!
+        </p>
+
+        <div class="wheel-stage reveal-item reveal-delay-1">
+          <div class="wheel-glow" aria-hidden="true"></div>
+
+          <!-- Top Golden Pointer -->
+          <svg id="wheel-pointer" class="wheel-pointer" viewBox="0 0 44 54" fill="none" aria-hidden="true">
+            <path
+              d="M22 52L6 20C3 14 7 4 22 4C37 4 41 14 38 20L22 52Z"
+              fill="url(#pointerGoldGrad)"
+              stroke="#42050D"
+              stroke-width="2.5"
+            />
+            <circle cx="22" cy="17" r="5" fill="#42050D" stroke="#FFF4C9" stroke-width="1.5" />
+            <defs>
+              <linearGradient id="pointerGoldGrad" x1="8" y1="4" x2="36" y2="50" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FFF4C9" />
+                <stop offset="0.5" stop-color="#D4AF37" />
+                <stop offset="1" stop-color="#9A6E10" />
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="wheel-outer-rim">
+            <div id="wheel-rotator" class="wheel-rotator">
+              <svg id="lucky-wheel-svg" viewBox="0 0 400 400" role="img" aria-label="Lucky Spin Wheel with 4 options: Better Luck Next Time, Blessings Note, Surprise Gift, Lucky Star"></svg>
+            </div>
+            <div class="wheel-center-hub" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l2.6 6.2L21 10.8l-6.4 2.6L12 20l-2.6-6.6L3 10.8l6.4-2.6L12 2z" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <button id="spin-now-btn" class="btn-royal-primary reveal-item reveal-delay-2" type="button">
+          SPIN NOW
+        </button>
+
+        <div id="spin-status-card" class="spin-status-card" hidden>
+          <div>Your Celebration Spin Result: <strong id="spin-status-label"></strong></div>
+          <button id="view-spin-result-btn" class="btn-link-gold" type="button">
+            View My Result Card
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SCREEN 5: FEEDBACK
+         ================================================================ -->
+    <section id="feedback" class="story-section section-feedback">
+      <div class="section-inner">
+        <div class="ivory-royal-panel reveal-item">
+          <span class="section-eyebrow">Guest Appreciation</span>
+          <h2 class="panel-heading">We Value Your Warm Feedback</h2>
+          <p class="panel-lead">
+            We hope you enjoyed this beautiful experience. Your presence and blessings mean a lot to us.
+          </p>
+
+          <form id="feedback-form" novalidate>
+            <span class="star-label">How was your experience?</span>
+
+            <div class="star-rating" role="radiogroup" aria-label="5-star rating">
+              <button type="button" class="star-btn" data-star="1" role="radio" aria-checked="false" aria-label="1 Star">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              </button>
+              <button type="button" class="star-btn" data-star="2" role="radio" aria-checked="false" aria-label="2 Stars">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              </button>
+              <button type="button" class="star-btn" data-star="3" role="radio" aria-checked="false" aria-label="3 Stars">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              </button>
+              <button type="button" class="star-btn" data-star="4" role="radio" aria-checked="false" aria-label="4 Stars">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              </button>
+              <button type="button" class="star-btn" data-star="5" role="radio" aria-checked="false" aria-label="5 Stars">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              </button>
+            </div>
+            <div id="rating-caption" class="rating-caption">Tap a star to rate</div>
+
+            <div class="feedback-field">
+              <label for="feedback-name">Your Name (Optional)</label>
+              <input
+                id="feedback-name"
+                class="royal-input"
+                type="text"
+                placeholder="Enter your name"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="feedback-field">
+              <label for="feedback-message">Write your feedback</label>
+              <textarea
+                id="feedback-message"
+                class="royal-textarea"
+                placeholder="Share your blessings or experience of our decor &amp; hospitality..."
+                required
+              ></textarea>
+            </div>
+
+            <p id="feedback-error" class="feedback-error" role="alert"></p>
+
+            <button type="submit" class="btn-maroon-submit">Submit Feedback</button>
+          </form>
+
+          <div id="feedback-success" class="feedback-success-box" hidden>
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#155748" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto;">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M8 12.5l2.5 2.5 5.5-5.5" />
+            </svg>
+            <h3>Dhanyavaad! Feedback Received</h3>
+            <p style="margin:0 0 14px; font-size:0.95rem;">
+              Thank you for sharing your warm wishes with Payal Mandap Decoration &amp; Catering Services.
+            </p>
+            <button id="go-contact-btn" type="button" class="btn-maroon-submit">
+              Continue to Contact Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SCREEN 6: THANK YOU & CONTACT INFORMATION
+         ================================================================ -->
+    <section id="contact" class="story-section section-contact">
+      <div class="section-inner">
+        <span class="section-eyebrow reveal-item">With Gratitude</span>
+        <h2 class="thankyou-headline reveal-item">
+          Thank You for Being Part of Our Celebration!
+        </h2>
+        <p class="thankyou-message reveal-item reveal-delay-1">
+          We hope you enjoyed this beautiful experience. Your presence and blessings mean a lot to us.
+        </p>
+
+        <div class="contact-card reveal-item reveal-delay-2">
+          <h3 class="contact-brand-name">PAYAL MANDAP DECORATION &amp; CATERING SERVICES</h3>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-meta-label">Contact Number</span>
+                <a id="contact-phone-text" class="contact-meta-value" href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-meta-label">WhatsApp</span>
+                <a id="contact-wa-text" class="contact-meta-value" href="https://wa.me/919876543210" target="_blank" rel="noopener">+91 98765 43210</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-meta-label">Location</span>
+                <a id="contact-map-link" class="contact-meta-value" href="#" target="_blank" rel="noopener">
+                  <span id="contact-address-text">Royal Mandap Enclave, Main Market Road, Maharashtra, India</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a id="btn-call-now" class="btn-action-call" href="tel:+919876543210">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              Call Now
+            </a>
+            <a id="btn-whatsapp-now" class="btn-action-whatsapp" href="https://wa.me/919876543210" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <p class="footer-board-link reveal-item reveal-delay-3">
+          Hosting an event? <a href="board.html">Open Printable Entrance Welcome Board &amp; QR</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Spin Wheel Result Popup Modal -->
+  <div id="spin-modal-backdrop" class="royal-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="royal-modal-card">
+      <span id="modal-badge" class="modal-badge">Royal Result</span>
+      <div id="modal-icon" class="modal-icon-circle" aria-hidden="true"></div>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-message" class="modal-message"></p>
+      <button id="modal-close-btn" class="modal-close-btn" type="button">Continue Celebration</button>
+    </div>
+  </div>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#42050D" />
+  <title>Physical Welcome Board — PAYAL MANDAP DECORATION &amp; CATERING SERVICES</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --maroon-deep: #2a0207;
+      --maroon-royal: #4a050f;
+      --maroon-rich: #6b0f1a;
+      --gold-light: #faecc0;
+      --gold-bright: #f3d878;
+      --gold-antique: #d4af37;
+      --gold-dark: #946c12;
+      --ivory: #fdf8ee;
+      --ivory-pure: #fffdf8;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 48px;
+      min-height: 100vh;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #3a040b 0%, #190104 100%);
+      color: var(--ivory);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+
+    /* Non-Printable Utility Bar */
+    .board-toolbar {
+      width: 100%;
+      max-width: 780px;
+      background: rgba(42, 2, 7, 0.88);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 18px;
+      padding: 16px 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .toolbar-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toolbar-title {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--gold-bright);
+      margin: 0;
+    }
+
+    .toolbar-back-link {
+      color: var(--gold-light);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid rgba(243, 216, 120, 0.45);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .toolbar-url-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toolbar-input {
+      flex: 1 1 260px;
+      min-height: 42px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      background: rgba(255, 253, 248, 0.96);
+      color: #2a0207;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .toolbar-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tb-btn {
+      min-height: 42px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--gold-antique);
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+    }
+
+    .tb-btn-gold {
+      background: linear-gradient(135deg, #f3d878, #d4af37);
+      color: #2e0308;
+    }
+
+    .tb-btn-maroon {
+      background: #5e0b16;
+      color: var(--ivory);
+    }
+
+    .toolbar-status {
+      font-size: 0.78rem;
+      color: rgba(253, 248, 238, 0.78);
+      word-break: break-all;
+    }
+
+    /* ========================================================================
+       PHYSICAL ROYAL INDIAN WEDDING ENTRANCE BOARD
+       ======================================================================== */
+    .welcome-board-frame {
+      position: relative;
+      width: min(760px, 100%);
+      aspect-ratio: 3 / 4;
+      background:
+        radial-gradient(circle at 50% 46%, #741120 0%, #4e0610 56%, #2b0207 100%);
+      border-radius: 10px;
+      padding: clamp(18px, 3.6vw, 34px);
+      box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.78),
+        0 0 0 2px #8f6812,
+        0 0 0 6px #3a040b,
+        0 0 0 8px #d4af37;
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+      justify-content: center;
+    }
+
+    /* Faint Traditional Mandala Watermark */
+    .board-mandala-bg {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      opacity: 0.14;
+    }
+
+    .board-mandala-bg svg {
+      width: 86%;
+      height: 86%;
+    }
+
+    /* Inner Double Gold & Jharokha Arch Container */
+    .board-arch-shell {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      border: 2.5px solid var(--gold-antique);
+      outline: 1px solid rgba(250, 236, 192, 0.45);
+      outline-offset: -10px;
+      padding: clamp(22px, 4.5vw, 46px) clamp(18px, 4vw, 44px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 52%, rgba(212, 175, 55, 0.1) 0%, transparent 66%);
+    }
+
+    /* Ornate Corner Floral SVG Decorations */
+    .corner-floral {
+      position: absolute;
+      width: clamp(68px, 13vw, 128px);
+      height: clamp(68px, 13vw, 128px);
+      pointer-events: none;
+      z-index: 4;
+    }
+    .corner-tl { top: 6px; left: 6px; }
+    .corner-tr { top: 6px; right: 6px; transform: scaleX(-1); }
+    .corner-bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
+    .corner-br { bottom: 6px; right: 6px; transform: scale(-1, -1); }
+
+    /* Side Vertical Floral Vine Borders */
+    .side-garland {
+      position: absolute;
+      top: 16%;
+      bottom: 16%;
+      width: clamp(16px, 2.5vw, 24px);
+      pointer-events: none;
+      opacity: 0.72;
+      z-index: 3;
+    }
+    .side-garland-left { left: 10px; }
+    .side-garland-right { right: 10px; transform: scaleX(-1); }
+
+    /* Top Royal Toran & Lotus Ornament */
+    .board-top-ornament {
+      width: min(320px, 76%);
+      height: auto;
+      margin-bottom: clamp(4px, 1vw, 10px);
+      filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.45));
+    }
+
+    /* Business Name ONLY — Readable from Distance */
+    .board-business-name {
+      font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(1.18rem, 3.65vw, 2.38rem);
+      line-height: 1.28;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0;
+      max-width: 19ch;
+      background: linear-gradient(180deg, #fff5d1 0%, #f3d878 48%, #c9972c 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 3px 10px rgba(0, 0, 0, 0.6));
+    }
+
+    .board-gold-rule {
+      width: min(260px, 60%);
+      height: 2px;
+      margin: clamp(8px, 1.5vw, 16px) auto;
+      background: linear-gradient(90deg, transparent, var(--gold-bright), transparent);
+    }
+
+    /* Large Centered Scannable QR Medallion */
+    .board-qr-medallion {
+      position: relative;
+      padding: clamp(10px, 1.8vw, 18px);
+      border-radius: clamp(18px, 3vw, 30px);
+      background: linear-gradient(145deg, #faecc0 0%, #d4af37 45%, #8f6812 100%);
+      box-shadow:
+        0 20px 50px rgba(10, 0, 2, 0.72),
+        0 0 38px rgba(243, 216, 120, 0.28);
+      margin: clamp(6px, 1.4vw, 14px) 0;
+    }
+
+    .board-qr-ivory-pad {
+      background: var(--ivory-pure);
+      border-radius: clamp(12px, 2.2vw, 22px);
+      padding: clamp(12px, 2.2vw, 22px);
+      border: 2px solid #4a050f;
+      width: clamp(190px, 42vw, 340px);
+      height: clamp(190px, 42vw, 340px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #board-qr-container {
+      width: 100%;
+      height: 100%;
+    }
+
+    #board-qr-container svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Small Instruction Below QR */
+    .board-instruction-pill {
+      margin-top: clamp(8px, 1.6vw, 16px);
+      padding: clamp(8px, 1.4vw, 14px) clamp(16px, 3vw, 30px);
+      border-radius: 999px;
+      border: 1.5px solid rgba(243, 216, 120, 0.72);
+      background: rgba(34, 2, 6, 0.65);
+      box-shadow: inset 0 0 18px rgba(212, 175, 55, 0.14);
+    }
+
+    .board-instruction-text {
+      margin: 0;
+      font-family: "Cinzel", Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(0.72rem, 1.85vw, 1.16rem);
+      letter-spacing: 0.16em;
+      color: var(--ivory);
+      text-transform: uppercase;
+    }
+
+    .board-bottom-ornament {
+      width: min(210px, 52%);
+      height: auto;
+      margin-top: clamp(4px, 1vw, 10px);
+    }
+
+    /* Print Mode — Only the Physical Board Renders Full-Bleed */
+    @page {
+      size: A3 portrait;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        padding: 0;
+        margin: 0;
+        background: #2a0207;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .board-toolbar {
+        display: none !important;
+      }
+      .welcome-board-frame {
+        width: 100vw;
+        height: 100vh;
+        max-width: none;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Non-Printable Setup & Export Controls -->
+  <aside class="board-toolbar" aria-label="Welcome Board Setup and Print Controls">
+    <div class="toolbar-head">
+      <h1 class="toolbar-title">Physical Welcome Board — QR &amp; Print Studio</h1>
+      <a class="toolbar-back-link" href="index.html">Open Guest Website →</a>
+    </div>
+
+    <div class="toolbar-url-row">
+      <input
+        id="qr-target-url"
+        class="toolbar-input"
+        type="url"
+        aria-label="Target Website URL for QR Code"
+        placeholder="https://sahil3612.github.io/student-demo/"
+      />
+      <button id="update-qr-btn" class="tb-btn tb-btn-maroon" type="button">Update QR URL</button>
+    </div>
+
+    <div class="toolbar-actions">
+      <div class="toolbar-btn-group">
+        <button id="download-board-btn" class="tb-btn tb-btn-gold" type="button">
+          Download Print PNG (2400×3200)
+        </button>
+        <button id="print-board-btn" class="tb-btn tb-btn-maroon" type="button">
+          Print / Save PDF
+        </button>
+      </div>
+      <span id="qr-url-status" class="toolbar-status"></span>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       PHYSICAL WEDDING WELCOME BOARD (Strictly Business Name + QR + Prompt)
+       ====================================================================== -->
+  <main class="welcome-board-frame" aria-label="Payal Mandap Decoration & Catering Services Entrance Board">
+    <!-- Sacred Traditional Mandala Background -->
+    <div class="board-mandala-bg" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none">
+        <circle cx="200" cy="200" r="188" stroke="#F3D878" stroke-width="1" stroke-dasharray="4 5" />
+        <circle cx="200" cy="200" r="154" stroke="#D4AF37" stroke-width="1.2" />
+        <circle cx="200" cy="200" r="120" stroke="#F3D878" stroke-width="1" />
+        <g stroke="#E2BE58" stroke-width="1">
+          <path d="M200 12 Q218 100 200 188 Q182 100 200 12 Z" />
+          <path d="M200 388 Q218 300 200 212 Q182 300 200 388 Z" />
+          <path d="M12 200 Q100 182 188 200 Q100 218 12 200 Z" />
+          <path d="M388 200 Q300 182 212 200 Q300 218 388 200 Z" />
+          <path d="M67 67 Q136 116 192 192 Q116 136 67 67 Z" />
+          <path d="M333 333 Q264 284 208 208 Q284 264 333 333 Z" />
+          <path d="M333 67 Q284 136 208 192 Q264 116 333 67 Z" />
+          <path d="M67 333 Q116 264 192 208 Q136 284 67 333 Z" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- Corner Floral Marigold & Rose Borders -->
+    <svg class="corner-floral corner-tl" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path d="M10 112 C10 52 52 10 112 10" stroke="#D4AF37" stroke-width="2.5" />
+      <path d="M18 104 C20 56 56 20 104 18" stroke="#F3D878" stroke-width="1.2" stroke-dasharray="3 3" />
+      <!-- Corner Rose & Marigold Blooms -->
+      <circle cx="28" cy="28" r="14" fill="#9E192E" stroke="#F3D878" stroke-width="1.5" />
+      <circle cx="28" cy="28" r="7" fill="#D4AF37" />
+      <circle cx="54" cy="20" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <circle cx="20" cy="54" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <path d="M64 15 C74 10 82 14 86 22 C76 24 69 21 64 15 Z" fill="#D4AF37" />
+      <path d="M15 64 C10 74 14 82 22 86 C24 76 21 69 15 64 Z" fill="#D4AF37" />
+      <circle cx="96" cy="14" r="4" fill="#FDF8EE" />
+      <circle cx="14" cy="96" r="4" fill="#FDF8EE" />
+    </svg>
+
+    <svg class="corner-floral corner-tr" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path d="M10 112 C10 52 52 10 112 10" stroke="#D4AF37" stroke-width="2.5" />
+      <path d="M18 104 C20 56 56 20 104 18" stroke="#F3D878" stroke-width="1.2" stroke-dasharray="3 3" />
+      <circle cx="28" cy="28" r="14" fill="#9E192E" stroke="#F3D878" stroke-width="1.5" />
+      <circle cx="28" cy="28" r="7" fill="#D4AF37" />
+      <circle cx="54" cy="20" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <circle cx="20" cy="54" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <path d="M64 15 C74 10 82 14 86 22 C76 24 69 21 64 15 Z" fill="#D4AF37" />
+      <path d="M15 64 C10 74 14 82 22 86 C24 76 21 69 15 64 Z" fill="#D4AF37" />
+      <circle cx="96" cy="14" r="4" fill="#FDF8EE" />
+      <circle cx="14" cy="96" r="4" fill="#FDF8EE" />
+    </svg>
+
+    <svg class="corner-floral corner-bl" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path d="M10 112 C10 52 52 10 112 10" stroke="#D4AF37" stroke-width="2.5" />
+      <path d="M18 104 C20 56 56 20 104 18" stroke="#F3D878" stroke-width="1.2" stroke-dasharray="3 3" />
+      <circle cx="28" cy="28" r="14" fill="#9E192E" stroke="#F3D878" stroke-width="1.5" />
+      <circle cx="28" cy="28" r="7" fill="#D4AF37" />
+      <circle cx="54" cy="20" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <circle cx="20" cy="54" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <path d="M64 15 C74 10 82 14 86 22 C76 24 69 21 64 15 Z" fill="#D4AF37" />
+      <path d="M15 64 C10 74 14 82 22 86 C24 76 21 69 15 64 Z" fill="#D4AF37" />
+      <circle cx="96" cy="14" r="4" fill="#FDF8EE" />
+      <circle cx="14" cy="96" r="4" fill="#FDF8EE" />
+    </svg>
+
+    <svg class="corner-floral corner-br" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <path d="M10 112 C10 52 52 10 112 10" stroke="#D4AF37" stroke-width="2.5" />
+      <path d="M18 104 C20 56 56 20 104 18" stroke="#F3D878" stroke-width="1.2" stroke-dasharray="3 3" />
+      <circle cx="28" cy="28" r="14" fill="#9E192E" stroke="#F3D878" stroke-width="1.5" />
+      <circle cx="28" cy="28" r="7" fill="#D4AF37" />
+      <circle cx="54" cy="20" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <circle cx="20" cy="54" r="9" fill="#D98A1E" stroke="#FAECF0" stroke-width="1" />
+      <path d="M64 15 C74 10 82 14 86 22 C76 24 69 21 64 15 Z" fill="#D4AF37" />
+      <path d="M15 64 C10 74 14 82 22 86 C24 76 21 69 15 64 Z" fill="#D4AF37" />
+      <circle cx="96" cy="14" r="4" fill="#FDF8EE" />
+      <circle cx="14" cy="96" r="4" fill="#FDF8EE" />
+    </svg>
+
+    <!-- Side Floral Garlands -->
+    <svg class="side-garland side-garland-left" viewBox="0 0 24 300" fill="none" aria-hidden="true">
+      <path d="M12 0 Q20 38 12 75 Q4 112 12 150 Q20 188 12 225 Q4 262 12 300" stroke="#D4AF37" stroke-width="1.5" />
+      <circle cx="12" cy="40" r="4.5" fill="#F3D878" />
+      <circle cx="12" cy="110" r="5" fill="#D98A1E" stroke="#F3D878" stroke-width="1" />
+      <circle cx="12" cy="185" r="4.5" fill="#F3D878" />
+      <circle cx="12" cy="258" r="5" fill="#D98A1E" stroke="#F3D878" stroke-width="1" />
+    </svg>
+    <svg class="side-garland side-garland-right" viewBox="0 0 24 300" fill="none" aria-hidden="true">
+      <path d="M12 0 Q20 38 12 75 Q4 112 12 150 Q20 188 12 225 Q4 262 12 300" stroke="#D4AF37" stroke-width="1.5" />
+      <circle cx="12" cy="40" r="4.5" fill="#F3D878" />
+      <circle cx="12" cy="110" r="5" fill="#D98A1E" stroke="#F3D878" stroke-width="1" />
+      <circle cx="12" cy="185" r="4.5" fill="#F3D878" />
+      <circle cx="12" cy="258" r="5" fill="#D98A1E" stroke="#F3D878" stroke-width="1" />
+    </svg>
+
+    <!-- Inner Arch Content -->
+    <section class="board-arch-shell">
+      <!-- Top Golden Lotus & Toran Motif -->
+      <svg class="board-top-ornament" viewBox="0 0 320 68" fill="none" aria-hidden="true">
+        <path d="M18 46 Q90 12 160 44 Q230 12 302 46" stroke="#D4AF37" stroke-width="2" />
+        <path d="M36 52 Q98 22 160 50 Q222 22 284 52" stroke="#F3D878" stroke-width="1.2" stroke-dasharray="3 3" />
+        <!-- Central Lotus -->
+        <path d="M160 6 C166 18 173 25 173 33 C173 40 167 45 160 45 C153 45 147 40 147 33 C147 25 154 18 160 6 Z" fill="#F3D878" />
+        <path d="M137 28 C144 26 151 31 153 40 C145 43 139 38 137 28 Z" fill="#D4AF37" />
+        <path d="M183 28 C176 26 169 31 167 40 C175 43 181 38 183 28 Z" fill="#D4AF37" />
+        <!-- Hanging Golden Bells -->
+        <circle cx="92" cy="36" r="4" fill="#F3D878" />
+        <circle cx="228" cy="36" r="4" fill="#F3D878" />
+        <circle cx="52" cy="48" r="3" fill="#FDF8EE" />
+        <circle cx="268" cy="48" r="3" fill="#FDF8EE" />
+      </svg>
+
+      <!-- ONLY Business Name -->
+      <header>
+        <h2 class="board-business-name">
+          PAYAL MANDAP DECORATION &amp; CATERING SERVICES
+        </h2>
+        <div class="board-gold-rule" aria-hidden="true"></div>
+      </header>
+
+      <!-- Large Centered Real Scannable QR Code -->
+      <div class="board-qr-medallion">
+        <div class="board-qr-ivory-pad">
+          <div id="board-qr-container"></div>
+        </div>
+      </div>
+
+      <!-- Small Instruction -->
+      <div class="board-instruction-pill">
+        <p class="board-instruction-text">SCAN TO EXPERIENCE THE CELEBRATION</p>
+      </div>
+
+      <!-- Subtle Bottom Golden Flourish -->
+      <svg class="board-bottom-ornament" viewBox="0 0 220 34" fill="none" aria-hidden="true">
+        <path d="M10 17 Q65 4 110 17 Q155 30 210 17" stroke="#D4AF37" stroke-width="1.6" />
+        <path d="M110 7 L116 17 L110 27 L104 17 Z" fill="#F3D878" />
+        <circle cx="70" cy="14" r="3" fill="#D4AF37" />
+        <circle cx="150" cy="20" r="3" fill="#D4AF37" />
+      </svg>
+    </section>
+  </main>
+
+  <script src="assets/qrcode.js"></script>
+  <script src="assets/config.js"></script>
+  <script src="assets/board.js"></script>
+</body>
+</html>
